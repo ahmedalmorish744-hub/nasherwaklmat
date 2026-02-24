@@ -1,0 +1,5 @@
+pyrogram==2.0.106
+pysocks==1.7.1
+cryptg==0.5.2
+tgcrypto==1.2.5
+aiohttp==3.13.3
